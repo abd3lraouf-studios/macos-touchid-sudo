@@ -6,7 +6,7 @@
 <h1 align="center">Touch ID for sudo</h1>
 
 <p align="center">
-    <strong>Enables Touch ID authentication for sudo, and keeps it working inside tmux.</strong><br>
+    <strong>Enables Touch ID authentication for sudo on macOS, keeps it working across system updates, and fixes the case the stock setup misses: tmux.</strong><br>
     macOS 14+ · MIT
 </p>
 
